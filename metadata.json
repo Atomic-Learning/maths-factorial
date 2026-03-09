@@ -1,0 +1,18 @@
+{
+    "title": "Mathematics: Factorial",
+    "slug": "maths-factorial",
+    "description": "Understand factorial notation and compute factorial values for non-negative integers.",
+    "authors": [
+        "chris-cooling"
+    ],
+    "tags": [
+        "maths"
+    ],
+    "duration": 1,
+    "prerequisites": [],
+    "related": [
+        "maths-factorial-product-notation",
+        "maths-factorial-recursion",
+        "example-python-factorial-recursive"
+    ]
+}
